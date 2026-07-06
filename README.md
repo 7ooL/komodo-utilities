@@ -32,6 +32,12 @@ An [Alerter](https://komo.do/docs/resources#alerter) that pushes to [Microsoft T
 
 [See README](/notifiers/teams/README.md)
 
+## MQTT Alerter
+
+An [Alerter](https://komo.do/docs/resources#alerter) that pushes native Komodo alert payloads to an MQTT broker
+
+[See README](/notifiers/mqtt/README.md)
+
 # [Actions](https://komo.do/docs/procedures)
 
 ## Find IP
